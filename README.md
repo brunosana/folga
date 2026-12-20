@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Contagem regressiva até 28/12</title>
+<title>CALMA AÍ PAI</title>
 <meta name="claude:search" content="Contagem regressiva em tempo real até 28 de dezembro, mostrando dias, horas, minutos e segundos restantes. Página simples de timer, countdown ou cronômetro regressivo, com visual escuro e números grandes.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>

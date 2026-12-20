@@ -61,6 +61,10 @@ h1{font-weight:400;font-size:clamp(1.2rem,3.5vw,1.6rem);margin:0 0 6px;color:var
             <source src="highlights/03.mp4" type="video/mp4" />
             Seu navegador não suporta o elemento de vídeo.
         </video>
+        <video muted controls loop style="width: 100%; max-width: 800px; margin-top: 20px;">
+            <source src="highlights/05.mp4" type="video/mp4" />
+            Seu navegador não suporta o elemento de vídeo.
+        </video>
         <img src="BASKA.png" alt="BASKA" width="800px" />
         <video muted controls loop style="width: 100%; max-width: 800px; margin-top: 20px;">
             <source src="highlights/04.mp4" type="video/mp4" />

@@ -35,35 +35,35 @@ h1{font-weight:400;font-size:clamp(1.2rem,3.5vw,1.6rem);margin:0 0 6px;color:var
 </head>
 <body>
 <main>
-<img src="./CALMA_AI_PAI.png" alt="CALMA AI PAI" width="1000px" />
+<img src="CALMA_AI_PAI.png" alt="CALMA AI PAI" width="1000px" />
 <div style="display: flex; justify-content: center; align-items: center;">
-    <img src="./GIF.gif" alt="Eu" width="300px" />
+    <img src="GIF.gif" alt="Eu" width="300px" />
 </div>
-<img src="./VOLTO_EM.png" alt="VOLTO EM" width="800px" />
+<img src="VOLTO_EM.png" alt="VOLTO EM" width="800px" />
   <div class="grid" role="timer" aria-live="off">
     <div class="cell"><span class="num" id="d">00</span><span class="lab">dias</span></div>
     <div class="cell"><span class="num" id="h">00</span><span class="lab">horas</span></div>
     <div class="cell"><span class="num" id="m">00</span><span class="lab">minutos</span></div>
     <div class="cell"><span class="num" id="s">00</span><span class="lab">segundos</span></div>
   </div>
-    <img src="./SAUDADES.png" alt="SAUDADES" width="800px" style="margin-top: 50px;"/>
+    <img src="SAUDADES.png" alt="SAUDADES" width="800px" style="margin-top: 50px;"/>
 
     <div>
         <video muted controls loop style="width: 100%; max-width: 800px; margin-top: 20px;">
-            <source src="./highlights/01.mp4" type="video/mp4" />
+            <source src="highlights/01.mp4" type="video/mp4" />
             Seu navegador não suporta o elemento de vídeo.
         </video>
         <video muted controls loop style="width: 100%; max-width: 800px; margin-top: 20px;">
-            <source src="./highlights/02.mp4" type="video/mp4" />
+            <source src="highlights/02.mp4" type="video/mp4" />
             Seu navegador não suporta o elemento de vídeo.
         </video>
         <video muted controls loop style="width: 100%; max-width: 800px; margin-top: 20px;">
-            <source src="./highlights/03.mp4" type="video/mp4" />
+            <source src="highlights/03.mp4" type="video/mp4" />
             Seu navegador não suporta o elemento de vídeo.
         </video>
-        <img src="./BASKA.png" alt="BASKA" width="800px" />
+        <img src="BASKA.png" alt="BASKA" width="800px" />
         <video muted controls loop style="width: 100%; max-width: 800px; margin-top: 20px;">
-            <source src="./highlights/04.mp4" type="video/mp4" />
+            <source src="highlights/04.mp4" type="video/mp4" />
             Seu navegador não suporta o elemento de vídeo.
         </video>
     </div>
